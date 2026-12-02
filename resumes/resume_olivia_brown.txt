@@ -1,0 +1,16 @@
+OLIVIA BROWN
+Product Manager
+olivia.brown@example.com | London, UK
+
+SUMMARY
+Product manager with 6 years of experience in SaaS. No programming background; strong in SQL for analytics.
+
+SKILLS
+Roadmapping, Agile, SQL, User Research, Jira, A/B Testing
+
+EXPERIENCE
+- Senior Product Manager, Cloudly (2021-Present): Launched a self-serve onboarding flow that lifted activation by 22%.
+- Product Analyst, MarketLoop (2018-2021): Ran A/B tests and defined KPIs for the growth team.
+
+EDUCATION
+MBA, London Business School (2018)

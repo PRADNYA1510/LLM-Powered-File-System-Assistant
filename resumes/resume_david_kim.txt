@@ -1,0 +1,16 @@
+DAVID KIM
+Full Stack Engineer
+david.kim@example.com | San Francisco, CA
+
+SUMMARY
+Full stack engineer with 5 years of experience. Python (Flask) on the backend, Vue.js on the frontend.
+
+SKILLS
+Python, Flask, Vue.js, MongoDB, Redis, Git
+
+EXPERIENCE
+- Full Stack Engineer, LaunchPad (2021-Present): Built a Flask and Vue.js booking platform used by 30k customers.
+- Web Developer, StartHub (2019-2021): Developed REST APIs in Node.js and Python.
+
+EDUCATION
+B.S. Computer Science, UC San Diego (2019)
